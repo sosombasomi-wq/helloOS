@@ -1,0 +1,10 @@
+{
+  "name": "HelloOS",
+  "description": "A futuristic web-based operating system with window management, hardware integration, and a sleek glassmorphism UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation",
+    "bluetooth"
+  ]
+}
